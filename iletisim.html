@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-witdht,initial-scale=1">
+        <title></title>
+    </head>
+<body>
+     <a href="../index.html">Anasayfa </a>|
+ <a href="../hakkimda.html">Hakkimda </a>|
+ <a href="projeler.html">Projeler </a>|
+  <a href="iletisim.html">İletisim </a>|
+  <h1>İletişim Bilgileri</h1>
+  <ul>
+    <li><b>E_Posta:</b>nzlyareeeeen422@gmail.com</li>
+    <li><b>Telefon:</b>+90 (532) 057 14 25</li>
+    <li><b>Adres:</b>Balıkesir,Türkiye</li>
+  </ul>
+  <p>Aşağıdaki butona tıklayarak direkt olarak bana email gönderebilirsiniz: </p>
+  <p><a href="mailto:nzlyareeeeen422@gmail.com">Email gönder</a></p>
+    <p><a href="../index.html">Anasayfa</a></p>
+      <h1>İletişim Formu</h1>
+    <form action="iletisimformu.php" method="post"></form>
+    <p>İletişim sağlamak için aşağıdaki formu doldurunuz.</p>
+    <fieldset>
+        <legend>Kişisel Bilgiler</legend>
+    <label for="name">Adınız:</label>
+    <input type="text" id="name" required>
+    <p></p>
+    <label for="surname">Soyadınız:</label>
+    <input type="text" id="surname" required>
+    <p>Cinsiyetiniz:</p>
+    <input type="radio" name="cinsiyet" id="cinsiyet">
+    <label for="cinsiyet">Kadın</label>
+    <input type="radio" name="cinsiyet" id="cinsiyet">
+    <label for="cinsiyet">Erkek</label>
+    <input type="radio" name="cinsiyet" id="cinsiyet">
+    <label for="cinsiyet">Belirtmek İstemiyorum</label>
+    </fieldset>
+    <p></p>
+    <p></p>
+    <fieldset>
+        <legend>Mesaj Bilgileri</legend>
+    <p></p>
+    <label for="eposta">E-posta:</label>
+    <input type="email" id="eposta" required>
+    <p>Mesajınızı yazın</p>
+    <textarea name="mesaj" id="mesaj" cols="30" rows="4" 
+    placeholder="İnternet Programcılığı-I/İletişim Formu" maxlength="500"></textarea>
+    <p>Mesaj İçeriği</p>
+    <select name="veri">
+        <option value="Teklif">Teklif</option>
+        <option value="Öneri">Öneri</option>
+        <option value="Şikayet">Şikayet</option>
+        <option value="Diğer">Diğer</option>
+    </select>
+    <p></p>
+    <label for="file">Dosya Yükleyebilirsiniz</label>
+    <p></p>
+    <input type="file" name="file" id="file">
+    </fieldset>
+    <p></p>
+    <button type="submit">Gönder</button>
+    <button type="reset">Temizle</button>
+</body>
+</html>
